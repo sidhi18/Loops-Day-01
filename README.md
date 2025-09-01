@@ -1,4 +1,5 @@
 Java Loops – Day 1 🚀
+
 Topics Covered
 
 While Loop – Entry-controlled loop (checks condition first).
@@ -26,8 +27,11 @@ Multiplication Table
 Example: Table of 5
 
 5 x 1 = 5
+
 5 x 2 = 10
+
 ...
+
 5 x 10 = 50
 
 
